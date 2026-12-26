@@ -1,0 +1,8 @@
+.env
+.venv/
+.install.*.log
+__pycache__/
+*.py[cod]
+.chroma/
+*.wav
+*.mp3
